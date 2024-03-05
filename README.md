@@ -7,7 +7,7 @@
 
 - 📝 I regularly write articles on [https://takshilp.medium.com/](https://takshilp.medium.com/)
 
-- 💬 Ask me about **react, solidity**
+- 💬 Ask me about **application security, cloud security, secure code reveiw**
 
 - 📫 How to reach me **le4kno3@gmail.com**
 
