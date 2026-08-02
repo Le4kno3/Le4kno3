@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Takshil</h1>
-<h3 align="center">Passionate about Appsec and Cloud Security</h3>
+<h3 align="center">Passionate about AI and Infra Security</h3>
 
-- 🌱 I’m currently improving my **DevSecOps Skills and Keeping up to date with Appsec**
+- 🌱 I’m currently improving my **Cloud & Infra Security and keeping up to date with new AI Security Attacks**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Le4kno3](https://github.com/Le4kno3)
 
