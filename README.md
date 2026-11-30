@@ -15,6 +15,9 @@
 
 <h3 align="left">My Projects:</h3>
 
+[Security Control Mapper (python)](https://github.com/Le4kno3/Security-Controls-Mapper)
+- A python based tool to map security controls with respective compliance requirements (ISO 27001, PCI DSS, and GDPR standards).
+
 [myRecon (python)](https://github.com/Le4kno3/myRecon)
 - Collection of python scripts designed to automate active intelligence gathering from extracted data to get interesting information in them.
 
