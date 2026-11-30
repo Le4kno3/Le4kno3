@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Takshil</h1>
-<h3 align="center">Passionate about AI and Infra Security</h3>
+<h3 align="center">Passionate about Cloud and Infra Security</h3>
 
 - 🌱 I’m currently improving my **Cloud & Infra Security and keeping up to date with new AI Security Attacks**
 
 - 📝 I regularly write articles on [https://takshilp.medium.com/](https://takshilp.medium.com/)
 
-- 💬 Ask me about **application security, cloud security, secure code reveiw**
+- 💬 Ask me about **application security, cloud security, infra security**
 
 - 📫 How to reach me **le4kno3@gmail.com**
 
