@@ -14,9 +14,12 @@
 - ⚡ Fun fact **Work Hard, Play Hard :-P**
 
 <h3 align="left">My Projects:</h3>
-<p align="left">
-  - [VA Reporting Tool](https://github.com/Le4kno3/VA_Report_tool)
-</p>
+
+[myRecon (python)](https://github.com/Le4kno3/myRecon)
+- Collection of python scripts designed to automate active intelligence gathering from extracted data to get interesting information in them.
+
+[VA Reporting Tool](https://github.com/Le4kno3/VA_Report_tool)
+- To extract Microsoft KB location details from remediation section of vulnerability report generated from Rapid7 vulnerability scanning.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
