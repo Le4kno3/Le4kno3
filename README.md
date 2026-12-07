@@ -18,7 +18,7 @@
 | Project | Tech / Focus | Summary |
 | :--- | :--- | :--- |
 | [AWS Infra Architecture & Security Processes (in-progress)](https://github.com/Le4kno3/AWS-Architecuture-Design) | AWS, Security, Governance | Production-like enterprise application project covering infrastructure design, configurations, policies, governance, and monitoring. |
-| [Enterprise Inventory Management Application](https://github.com/Le4kno3/Enterprise-Inventory-Management-Application) | AWS, Terraform, Ansible, GitHub Actions, Node.js, TypeScript, Express | Inventory management app deployed on AWS with Terraform provisioning, Ansible (SSM) configuration, and push-triggered GitHub Actions CI/CD. |
+| [Enterprise Inventory Management Application](https://github.com/theunauthorized403/Enterprise-Inventory-Management-Application) | AWS, Terraform, Ansible, GitHub Actions, Node.js, TypeScript, Express | Inventory management app deployed on AWS with Terraform provisioning, Ansible (SSM) configuration, and push-triggered GitHub Actions CI/CD. |
 | [Security Control Mapper](https://github.com/Le4kno3/Security-Controls-Mapper) | Python, ISO 27001, PCI DSS, GDPR | Python tool that maps security controls to ISO 27001, PCI DSS, and GDPR compliance requirements. |
 | [myRecon](https://github.com/Le4kno3/myRecon) | Python, Recon / OSINT | Collection of Python scripts automating active intelligence gathering from extracted data to surface key findings. |
 | [VA Reporting Tool](https://github.com/Le4kno3/VA_Report_tool) | Vulnerability Management, Rapid7 | Extracts Microsoft KB location details from the remediation section of Rapid7 vulnerability scan reports. |
